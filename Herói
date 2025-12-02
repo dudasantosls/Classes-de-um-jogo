@@ -1,0 +1,44 @@
+class Heroi {
+    constructor(nome, idade, tipo) {
+        this.nome = nome;
+        this.idade = idade;
+        this.tipo = tipo;
+    }
+
+    atacar() {
+        let ataque = "";
+
+        if (this.tipo === "guerreiro") {
+            ataque = "espada";
+        } else if (this.tipo === "mago") {
+            ataque = "magia";
+        } else if (this.tipo === "monge") {
+            ataque = "artes marciais";
+        } else if (this.tipo === "ninja") {
+            ataque = "shuriken";
+        } else {
+            ataque = "um ataque desconhecido";
+        }
+
+        console.log(`O ${this.tipo} atacou usando ${ataque}`);
+        alert(`O ${this.tipo} atacou usando ${ataque}`);
+    }
+}
+
+// Coletar dados do usuário
+let nome = prompt("Qual é o seu nome?");
+alert("Olá, " + nome + "!");
+
+let idade = prompt("Qual é a sua idade?");
+alert("Idade registrada: " + idade);
+
+let tipo = prompt("Qual é o tipo do seu herói? (guerreiro, mago, monge ou ninja)");
+alert("Herói selecionado: " + tipo);
+
+// Criar objeto
+let heroi = new Heroi(nome, idade, tipo);
+
+// Chamar ataque
+heroi.atacar();
+
+    
